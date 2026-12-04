@@ -1,16 +1,28 @@
-## Hi there 👋
+### Oi, eu sou o Thiago Hughes 🎩
 
-<!--
-**ThiHughes/ThiHughes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** focado no desenvolvimento de aplicações desktop e backend, modelagem de sistemas e boas práticas de engenharia.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias e Ferramentas
+
+- **Linguagens & Frameworks:** Java, JavaFX, Hibernate, SQL
+- **Banco de Dados:** PostgreSQL
+- **Ferramentas & Modelagem:** Maven, Git, GitHub, IntelliJ IDEA, Scene Builder, UML, LaTeX
+
+---
+
+<details>
+  <summary><strong>Colaborações e Projetos em Equipe</strong> (clique para expandir)</summary>
+  <br>
+
+  - **[estoque-grafica](https://github.com/Mikael-Theovaldo/estoque-grafica.git)** — *Papel: Desenvolvedor / Líder de Documentação Técnica*
+    <br>Sistema de estoque desenvolvido para uma gráfica, para acomapanhamento de entrada e saída de produtos.
+
+</details>
+
+---
+
+### Contato
+
+- **GitHub:** [@ThiHughes](https://github.com/ThiHughes)
